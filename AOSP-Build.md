@@ -20,6 +20,7 @@ $ repo sync
 ``` bash
 $ sudo apt-get install gcc-arm-linux-gnueabihf 
 $ sudo apt-get install g++-arm-linux-gnueabihf
+$ sudo apt-get install python-mako
 ```
 
 ## Linux Kernel Build
@@ -82,4 +83,15 @@ Settings/res/layout/setup_password_item.xml
 +       android:inputType="text" />
 -       android:inputType="text">
 -   </EditText>
+```
+
+# Build AOSP
+Reference : 
+* https://github.com/android-rpi/device_brcm_rpi3/tree/pie
+* https://source.android.com/setup/build/building
+
+``` bash
+$ source build/envsetup.sh
+$ lunch rpi3-eng
+$ make ramdisk systemimage
 ```
